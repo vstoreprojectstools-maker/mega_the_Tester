@@ -1,0 +1,1 @@
+package tests; import base.BaseTest; import pages.GoogleHomePage; import org.testng.*; import org.testng.annotations.*; public class GoogleSearchTest extends BaseTest{@Test public void verify(){GoogleHomePage g=new GoogleHomePage(driver); g.open(); g.search("Selenium WebDriver"); Assert.assertTrue(driver.getTitle().contains("Selenium"));}}
