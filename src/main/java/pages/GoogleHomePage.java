@@ -1,0 +1,1 @@
+package pages; import org.openqa.selenium.*; public class GoogleHomePage{WebDriver d; By q=By.name("q"); public GoogleHomePage(WebDriver d){this.d=d;} public void open(){d.get("https://www.google.com");} public void search(String s){d.findElement(q).sendKeys(s); d.findElement(q).submit();}}
